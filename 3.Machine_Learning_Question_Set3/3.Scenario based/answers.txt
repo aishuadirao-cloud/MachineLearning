@@ -1,0 +1,39 @@
+1. A Power company wants to predict the electricity demand in different regions based on past usage, temperature, and time of year. What type of
+ML algo will be suitable?
+A: its a ML Supervised regression as the output is electricity demand which is a numerical value and we have the past data. 
+
+2. An e-commerce platform wants to identify and filter out fake product reviews based on user behavior, review patterns, and sentiment analysis. 
+What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: is a ML classification problem. AS the output is a fake or no and we have the past history of input and output
+
+3. A city traffic department wants to estimate traffic congestion levels based on GPS data, road construction reports, and weather conditions. 
+What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: its a ML Clustering problem. As there is no specific output and just grouping the areas based on traffic congestion. 
+
+4. A bank wants to determine whether a loan applicant should be approved or rejected based on income, credit history, and previous loan repayment 
+behavior. What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: ML Classification problem. Output is loan approval or not. Based on their behavior, credit score. 
+
+5. A factory wants to automatically detect defective products using images from a quality control camera. 
+What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: ML Classification problem. Output being defective image and non defective image. Based on past history and their criterias. 
+
+6. An agricultural company wants to predict the best crops to grow based on soil composition, rainfall, and past harvest data. 
+What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: ML Classification problem. output the type of crops based on the inputs. 
+
+7. A business wants to analyze customer responses to different types of advertisements and promotions to determine 
+ most effective marketing strategy. What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: A clustering problem. As there is no definitive output so we can group the responses based on the other parameter. 
+
+8. A software company wants to build a system that can analyze source code and predict whether a particular piece of code is
+ likely to contain a bug. What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: no need to predict as the user can test using the dummy data.
+
+9. A fitness app wants to recommend personalized workout plans for users based on their exercise history, fitness level, and preferences. 
+What type of machine learning approach would be suitable? Outline the steps to build the model.
+A: Classification problem.
+
+10. A social media platform wants to detect fake accounts by analyzing user activity, posting patterns, and interactions with other users.
+ Give steps to Achieve.
+ A: Classification problem. 
